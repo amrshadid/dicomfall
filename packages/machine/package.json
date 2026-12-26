@@ -32,8 +32,8 @@
   "dependencies": {
     "@dicomfall/core": "workspace:*",
     "comlink": "^4.4.2",
-    "v86": "0.5.471",
-    "zustand": "^5.1.0"
+    "v86": "0.5.494",
+    "zustand": "^5.1.1"
   },
   "peerDependencies": {
     "react": "^19.3.1"
